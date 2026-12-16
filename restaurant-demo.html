@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maison Ember | Demo restaurant website by upLAANCER</title>
+<meta name="description" content="Demo project: a fictional premium restaurant website designed by upLAANCER.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#140e0b;--bg2:#1e1510;--gold:#d9a85f;--cream:#f4e8d4;--mut:#b9a68f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--cream);font:16px/1.7 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0 0 .5em}
+h1{font-size:clamp(3rem,9vw,6.5rem)}h2{font-size:clamp(2rem,5vw,3.2rem)}h3{font-size:1.5rem;margin:0}
+p{color:var(--mut);margin:0 0 1em}a{color:inherit;text-decoration:none}
+.wrap{width:min(1040px,100% - 2.5rem);margin-inline:auto}
+.demo-bar{background:#080D18;color:#fff;font:600 .85rem/1.4 Inter,sans-serif;padding:.6rem 1rem;text-align:center}
+.demo-bar a{color:#00D4FF;text-decoration:underline;margin-left:.5rem}
+header{display:flex;justify-content:space-between;align-items:center;padding:1.3rem 0;flex-wrap:wrap;gap:.8rem}
+.logo{font:700 1.6rem "Cormorant Garamond",serif;letter-spacing:.04em;color:var(--gold)}
+nav{display:flex;gap:1.4rem;flex-wrap:wrap}nav a{color:var(--mut);font-size:.95rem}nav a:hover{color:var(--gold)}
+.hero{min-height:78vh;display:grid;align-content:center;padding:4rem 0;background:radial-gradient(ellipse at 75% 30%,rgba(217,168,95,.22),transparent 60%)}
+.hero p{font-size:1.15rem;max-width:46ch}
+.btn{display:inline-block;padding:.9rem 2rem;border:1px solid var(--gold);color:var(--gold);border-radius:2px;font-weight:600;cursor:pointer;background:none;font-family:inherit;font-size:1rem;transition:.25s}
+.btn:hover,.btn.f{background:var(--gold);color:#140e0b}
+section{padding:5rem 0}.alt{background:var(--bg2)}
+.tabs{display:flex;gap:.6rem;margin:1.5rem 0 2rem;flex-wrap:wrap}
+.tabs button{background:none;border:1px solid rgba(217,168,95,.3);color:var(--mut);padding:.55rem 1.3rem;border-radius:999px;cursor:pointer;font:inherit}
+.tabs button[aria-selected=true]{background:var(--gold);color:#140e0b;border-color:var(--gold)}
+.menu{display:grid;gap:1.4rem 3rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.dish{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;border-bottom:1px dotted rgba(217,168,95,.3);padding-bottom:1rem}
+.dish p{grid-column:1/-1;margin:0;font-size:.92rem}.dish b{color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:1.3rem}
+.dish[hidden]{display:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+form{display:grid;gap:1rem}label{font-size:.9rem;color:var(--mut)}
+input,select{width:100%;margin-top:.3rem;background:var(--bg);color:var(--cream);border:1px solid rgba(217,168,95,.3);padding:.8rem;border-radius:2px;font:inherit}
+input:focus,select:focus,.btn:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#ok{color:var(--gold);min-height:1.5em;margin:0}
+footer{padding:2rem 0;text-align:center;font-size:.88rem;color:var(--mut);border-top:1px solid rgba(217,168,95,.2)}
+</style>
+</head>
+<body>
+<div class="demo-bar">DEMO PROJECT: a fictional restaurant by upLAANCER.<a href="portfolio.html">Back to portfolio</a></div>
+<div class="wrap"><header><a class="logo" href="#top">Maison Ember</a><nav aria-label="Demo"><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#reserve">Reserve</a><a href="#visit">Visit</a></nav></header></div>
+<main id="top">
+<div class="hero"><div class="wrap"><h1>Fire, season,<br>and time.</h1><p>An imagined tasting-menu restaurant where every plate is cooked over open flame.</p><p><a class="btn f" href="#reserve">Reserve a table</a> <a class="btn" href="#menu">See the menu</a></p></div></div>
+<section id="menu" class="alt"><div class="wrap"><h2>The menu</h2><p>Sample dishes for the demo. Prices are fictional.</p>
+<div class="tabs" role="tablist" aria-label="Menu sections">
+<button role="tab" aria-selected="true" data-c="starters">Starters</button><button role="tab" aria-selected="false" data-c="mains">Mains</button><button role="tab" aria-selected="false" data-c="desserts">Desserts</button></div>
+<div class="menu" id="items">
+<div class="dish" data-c="starters"><h3>Charred leek</h3><b>₹420</b><p>Smoked butter, hazelnut, pickled shallot.</p></div>
+<div class="dish" data-c="starters"><h3>Burnt aubergine</h3><b>₹460</b><p>Tahini, pomegranate, warm flatbread.</p></div>
+<div class="dish" data-c="starters"><h3>Ember paneer</h3><b>₹480</b><p>Green chilli oil, mint, lime.</p></div>
+<div class="dish" data-c="mains" hidden><h3>Wood-fired lamb</h3><b>₹1,150</b><p>Slow-cooked shoulder, garlic yoghurt, herbs.</p></div>
+<div class="dish" data-c="mains" hidden><h3>Whole fish</h3><b>₹1,280</b><p>Grilled over coals, citrus, fennel salad.</p></div>
+<div class="dish" data-c="mains" hidden><h3>Mushroom pot</h3><b>₹890</b><p>Roasted mushrooms, miso, crisp rice.</p></div>
+<div class="dish" data-c="desserts" hidden><h3>Smoked chocolate</h3><b>₹520</b><p>Dark chocolate cremeux, sea salt, cherry.</p></div>
+<div class="dish" data-c="desserts" hidden><h3>Burnt honey tart</h3><b>₹480</b><p>Buttery crust, cultured cream.</p></div>
+</div></div></section>
+<section id="story"><div class="wrap two"><div><h2>Our story</h2></div><div><p>Maison Ember is a made-up restaurant created to show how upLAANCER designs for hospitality: warm colour, elegant type, and a menu that is easy to scan on a phone.</p><p>Replace this text with the real story of a restaurant client.</p></div></div></section>
+<section id="reserve" class="alt"><div class="wrap two"><div><h2>Reserve a table</h2><p>This form is a demo. It does not book anything or send any data.</p></div>
+<form id="rf"><label>Name<input required autocomplete="name"></label>
+<label>Date<input type="date" required></label>
+<label>Guests<select><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<button class="btn f" type="submit">Request table</button><p id="ok" role="status" aria-live="polite"></p></form></div></section>
+<section id="visit"><div class="wrap two"><div><h2>Visit</h2></div><div><p>Fictional address, Demo Street, Your City<br>Open Tuesday to Sunday, 6 pm to 11 pm<br>demo@example.com</p></div></div></section>
+</main>
+<footer>Demo project by <a href="index.html" style="text-decoration:underline">upLAANCER</a>. Not a real business.</footer>
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected',x===b)});
+document.querySelectorAll('.dish').forEach(function(d){d.hidden=d.dataset.c!==b.dataset.c});});});
+document.getElementById('rf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').textContent='Demo only: no booking was made. A real site would confirm your table here.';});
+</script>
+</body>
+</html>

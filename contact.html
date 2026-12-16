@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | upLAANCER</title>
+<meta name="description" content="Start a project with upLAANCER. Send a website enquiry by email.">
+<meta name="theme-color" content="#080D18">
+<meta property="og:title" content="Contact | upLAANCER">
+<meta property="og:description" content="Start a project with upLAANCER. Send a website enquiry by email.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap bar">
+<a class="brand" href="index.html" aria-label="upLAANCER home"><img src="logo.svg" alt="" width="36" height="36"><span class="wm"><b>up</b>LAANCER</span></a>
+<nav aria-label="Main"><button class="tog" aria-expanded="false" aria-controls="menu" aria-label="Toggle menu"><i></i></button>
+<ul id="menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a class="cta" href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+</div></header>
+<main id="main">
+<section class="pagehead"><div class="wrap"><h1>Start a project</h1><p class="lead">Tell us what you need. This site has no server, so the form opens your email app with your enquiry filled in. You then press send.</p></div></section>
+<section><div class="wrap split" style="align-items:start">
+<form id="enquiry" data-email="hello@your-domain.com" action="mailto:hello@your-domain.com" method="post" enctype="text/plain">
+<div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+<div><label for="business">Business name</label><input id="business" name="business" autocomplete="organization"></div>
+<div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+<div><label for="service">Service required</label><select id="service" name="service" required><option value="Business Website Development">Business Website Development</option><option value="Restaurant and Cafe Websites">Restaurant and Cafe Websites</option><option value="Landing Page Development">Landing Page Development</option><option value="Responsive Web Design">Responsive Web Design</option><option value="Website Redesign">Website Redesign</option><option value="Website Maintenance">Website Maintenance</option></select></div>
+<div><label for="message">Project description</label><textarea id="message" name="message" required></textarea></div>
+<button class="btn btn-p" type="submit">Prepare my enquiry email</button>
+<p id="status" role="status" aria-live="polite"></p>
+<p class="note">Frontend demo: nothing is stored or sent by this website. If your email app does not open, write to the address on this page.</p>
+</form>
+<div class="grid" style="grid-template-columns:1fr">
+<article class="card"><h3>Email</h3><p>Placeholder address. Replace it in the files before launch.</p><a class="more" href="mailto:hello@your-domain.com">hello@your-domain.com</a></article>
+<article class="card"><h3>Instagram</h3><p>Placeholder link. Replace it with your profile URL.</p><a class="more" href="https://www.instagram.com/" target="_blank" rel="noopener">instagram.com/your-handle</a></article></div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="fgrid">
+<div><a class="brand" href="index.html"><img src="logo.svg" alt="" width="36" height="36"><span class="wm"><b>up</b>LAANCER</span></a>
+<p style="margin-top:1rem">Build. Innovate. Elevate. Websites and digital solutions for growing businesses.</p></div>
+<div><h3>Pages</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h3>Get in touch</h3><ul><li><a href="mailto:hello@your-domain.com">hello@your-domain.com</a></li><li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram (add your handle)</a></li><li><a href="contact.html">Start a project</a></li></ul></div>
+</div>
+<p class="copy">&copy; <span id="year">2026</span> upLAANCER. All rights reserved.</p>
+</div></footer>
+<script src="script.js"></script>
+</body>
+</html>
